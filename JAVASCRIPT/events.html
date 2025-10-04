@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <h1>hello developer</h1>
+     <button id="stop">Stop</button>
+</body>
+<script>
+     const changetext = function(){
+          document.querySelector('h1').innerHTML="devops engineer"
+     }
+
+     setTimeout(changetext,3000)
+
+     document.getElementById('stop').addEventListener('click',function(){
+          alert("you clicked the button")
+          clearTimeout(changetext)
+     })
+
+     const saydate = function(str){
+          console.log(str,Date.now());
+     }
+
+     const intervalid = setInterval(saydate,2000,"the time and date is:")
+     clearInterval(intervalid)  //to stop the interval
+
+     
+</script>
+</html>
